@@ -115,16 +115,16 @@ const andrew = {
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=andrewsilva&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0b0f2a&title_color=8B7CF6&icon_color=8B7CF6" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andrewsilva&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0b0f2a&title_color=8B7CF6" />
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+</p>
+
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=andrewsilva&theme=tokyonight&hide_border=true&background=0b0f2a&ring=8B7CF6&fire=8B7CF6&currStreakLabel=8B7CF6" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=andrewsilva&bg_color=0b0f2a&color=c0caf5&line=8B7CF6&point=e6e6ff&area=true&hide_border=true" />
 </p>
 
 <!-- Footer -->
